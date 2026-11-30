@@ -41,7 +41,7 @@ set(RURIMA_CORE_SOURCES
     src/ruri/src/passwd.c
     src/ruri/src/ps.c
     src/ruri/src/ruri.c
-    src/ruri/src/flags.o
+    src/ruri/src/flags.c
     # ruri easteregg
     src/ruri/src/easteregg/action.c
     src/ruri/src/easteregg/nekofeng.c
